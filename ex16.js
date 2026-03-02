@@ -1,0 +1,1 @@
+//16-Criar um programa que mostre qual tipo de triângulo de acordo com seus lados (Equilatero, isóceles e escalneo)
